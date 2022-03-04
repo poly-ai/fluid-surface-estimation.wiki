@@ -21,9 +21,19 @@ To create datasets that simulate various wave types, use `src/data/make_dataset.
 ```python
 import src.data.wave_advection_diffusion as advection_diffusion
 import src.data.wave_CFD as cfd
+
+# Example: creating sequence for advection diffusion wave
+data = advection_diffusion.create_wave() # supply required arguments
 ```
 
 See below for details on each of these wave types.
 
 *Note: the data processing of train_X and train_Y will be handled by the conv_LSTM.*
+
+#### Diffusion Advection
+TODO: Add description 
+
+#### Shallow
+TODO: Add description
+
 
