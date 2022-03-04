@@ -1,0 +1,29 @@
+## Wave data representation
+
+3-dimensional tensor with shape `(NUM_FRAMES, FRAME_HEIGHT, FRAME_WIDTH)`
+
+An outputted file, `wave_data.npy`, can be loaded and indexed as follows:
+
+```python
+wave_data = np.load('wave_data.npy', allow_pickle=True)
+wave_data[FRAME_INDEX, Y, X]`
+
+# Example: get the 2-dimensional array of height values when time t=0 (first frame in sequence)
+first_frame = wave_data[0, :, :]
+```
+
+## Generating wave data
+
+To create datasets that simulate various wave types, use `src/data/make_dataset.py`
+
+
+`make_dataset.py` references functions from other files in the `src/data` module to create and save a data file as output.
+```python
+import src.data.wave_advection_diffusion as advection_diffusion
+import src.data.wave_CFD as cfd
+```
+
+See below for details on each of these wave types.
+
+*Note: the data processing of train_X and train_Y will be handled by the conv_LSTM.*
+
