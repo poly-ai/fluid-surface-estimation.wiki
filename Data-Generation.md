@@ -2,21 +2,28 @@
 
 3-dimensional tensor with shape `(NUM_FRAMES, FRAME_HEIGHT, FRAME_WIDTH)`
 
-An outputted file, `wave_data.npy`, can be loaded and indexed as follows:
+An outputted file, `wave_sine.npy`, can be loaded and indexed as follows:
 
 ```python
-wave_data = np.load('wave_data.npy', allow_pickle=True)
-wave_data[FRAME_INDEX, Y, X]`
+wave_data = np.load('wave_sine.npy', allow_pickle=True)
 
-# Example: get the 2-dimensional array of height values when time t=0 (first frame in sequence)
-first_frame = wave_data[0, :, :]
+# Get the 2-dimensional array of height values when time t=0 (first frame in sequence)
+first_frame = wave_sine[0, :, :]
 ```
 
 ## Generating wave data
 
 To create datasets that simulate various wave types, use `src/data/make_dataset.py`
 
+```bash
+python src/data/make_dataset.py OUTPUT_FILEPATH IMAGE_DIMENSION NUM_FRAMES DURATION
+```
+*Example:*
+```bash
+python src/data/make_dataset.py "./data/processed/wave_sine.npy" 64 1000 5
+```
 
+## Contributing
 `make_dataset.py` references functions from other files in the `src/data` module to create and save a data file as output.
 ```python
 import src.data.wave_advection_diffusion as advection_diffusion
@@ -30,6 +37,7 @@ See below for details on each of these wave types.
 
 *Note: the data processing of train_X and train_Y will be handled by the conv_LSTM.*
 
+## Wave type definitions
 #### Diffusion Advection
 TODO: Add description 
 
