@@ -20,7 +20,7 @@ python src/data/make_dataset.py OUTPUT_FILEPATH IMAGE_DIMENSION NUM_FRAMES DURAT
 ```
 *Example:*
 ```bash
-python src/data/make_dataset.py "./data/processed/wave_sine.npy" 64 1000 5
+python src/data/make_dataset.py "./data/processed/wave_sine.npy" 64 200 5
 ```
 
 ## Contributing
