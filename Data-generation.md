@@ -2,16 +2,7 @@
 
 3-dimensional tensor with shape `(NUM_FRAMES, FRAME_HEIGHT, FRAME_WIDTH)`
 
-An outputted file, `wave_sine.npy`, can be loaded and indexed as follows:
-
-```python
-wave_data = np.load('wave_sine.npy', allow_pickle=True)
-
-# Get the 2-dimensional array of height values when time t=0 (first frame in sequence)
-first_frame = wave_sine[0, :, :]
-```
-
-## Generating wave data
+## Generating data
 
 To create datasets that simulate various wave types, use `src/data/make_dataset.py`
 
@@ -21,6 +12,18 @@ python src/data/make_dataset.py OUTPUT_FILEPATH IMAGE_DIMENSION NUM_FRAMES DURAT
 *Example:*
 ```bash
 python src/data/make_dataset.py "./data/processed/wave_sine.npy" 64 200 5
+```
+
+
+## Loading data
+
+An outputted file, `wave_sine.npy`, can be loaded and indexed as follows:
+
+```python
+wave_data = np.load('wave_sine.npy', allow_pickle=True)
+
+# Get the 2-dimensional array of height values when time t=0 (first frame in sequence)
+first_frame = wave_sine[0, :, :]
 ```
 
 ## Contributing
