@@ -11,7 +11,7 @@ The `-t`, or `--three-dimensional` option takes a boolean and defaults to `0` fo
 *Example:*
 ```bash
 # Create dataset
-python src/data/make_dataset.py "./data/processed/wave_sine.npy" 64 200 5
+python src/data/make_dataset.py "./data/processed/wave_sine.npy" 64 200
 
 # Create 2D visualization
 python src/visualization/visualize.py data/processed/wave_sine.npy animations/wave_sine_2D.mp4 -t 0
