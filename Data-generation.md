@@ -7,9 +7,9 @@
 To create datasets that simulate various wave types, use `src/data/make_dataset.py`
 
 ```bash
-python src/data/make_dataset.py OUTPUT_FILEPATH IMAGE_DIMENSION NUM_FRAMES DURATION
+python src/data/make_dataset.py OUTPUT_FILEPATH IMAGE_DIMENSION NUM_FRAMES
 ```
-*Example:* (Chun-Wei Update: No need to specify duration anymore. Constant time step is used now)
+*Example:* 
 ```bash
 python src/data/make_dataset.py "./data/processed/wave_sine.npy" 64 200
 ```
