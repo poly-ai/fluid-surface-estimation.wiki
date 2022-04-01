@@ -36,7 +36,8 @@ string SAVED_MODEL_FILENAME (file to save the best trained model)
 int NUM_EPOCHS (small value for test, > 1000 for real training)
 
 # main.py running log
-<img width="1078" alt="run_log" src="https://user-images.githubusercontent.com/17584164/161200459-230bf255-bbf5-4a1c-9c73-3ba2629582d3.png">
+<img width="1083" alt="run_log" src="https://user-images.githubusercontent.com/17584164/161201364-6880ed8b-6601-4bdb-ab78-2dc8ed83a98b.png">
+
 (if image cannot display, check ./fluid-surface-estimation/reports/figures.run_log.png)
 
 # 3 Epoch training history
