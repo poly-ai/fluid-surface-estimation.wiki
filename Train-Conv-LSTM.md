@@ -32,3 +32,6 @@ string PRE_TRAINED_MODEL_FILENAME (file of the pre-trained model)
 string SAVED_MODEL_FILENAME (file to save the best trained model)
 
 int NUM_EPOCHS (small value for test, > 1000 for real training)
+
+# Running log
+
