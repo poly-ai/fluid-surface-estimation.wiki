@@ -16,6 +16,7 @@ PRE_TRAINED_MODEL_DIR = " ./fluid-surface-estimation/models/ "
 
 The pre-trained model is loaded from " ./fluid-surface-estimation/models/convLSTM/<PRE_TRAINED_MODEL_FILENAME> " 
 
+
 # Saved Trained Model
 After training, the model with best validation loss is saved to " ./fluid-surface-estimation/models/convLSTM/<SAVED_MODEL_FILENAME> "
 
@@ -34,4 +35,5 @@ string SAVED_MODEL_FILENAME (file to save the best trained model)
 int NUM_EPOCHS (small value for test, > 1000 for real training)
 
 # main.py running log
-check ./fluid-surface-estimation/reports/figures.run_log.png
+<img width="1078" alt="run_log" src="https://user-images.githubusercontent.com/17584164/161200459-230bf255-bbf5-4a1c-9c73-3ba2629582d3.png">
+(if image cannot display, check ./fluid-surface-estimation/reports/figures.run_log.png)
