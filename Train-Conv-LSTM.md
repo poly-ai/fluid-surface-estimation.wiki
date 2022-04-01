@@ -34,5 +34,4 @@ string SAVED_MODEL_FILENAME (file to save the best trained model)
 int NUM_EPOCHS (small value for test, > 1000 for real training)
 
 # main.py running log
-<img src='https://github.com/poly-ai/fluid-surface-estimation/reports/figures/run_log.png' alt='main.py run log' height='200px'/>
-
+check ./fluid-surface-estimation/reports/figures.run_log.png
