@@ -1,3 +1,5 @@
+Using Git LFS on University computers requires setup, explained below.
+
 # Great Lakes Cluster
 
 Create a `bin/` directory in your user directory (if not already created)
