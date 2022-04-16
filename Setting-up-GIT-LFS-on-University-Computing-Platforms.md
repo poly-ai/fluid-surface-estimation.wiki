@@ -29,3 +29,8 @@ Follow all steps for the Great Lakes setup above. Then, add the following line t
 ```
 export PATH="/home/<your username>/bin:$PATH"
 ```
+
+Finally, simply run the following command (or just log out and back in)
+```
+source ~/.bash_profile
+```
